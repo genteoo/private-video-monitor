@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Private Video Monitor — Personal POC</title>
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--accent:#60a5fa;--muted:#9ca3af;--white:#ffffff}
+    body{margin:0;font-family:Inter,Segoe UI,Roboto,Arial;color:var(--white);background:linear-gradient(180deg,#071124 0%, #0f1724 100%);display:flex;align-items:center;justify-content:center;height:100vh}
+    .card{background:linear-gradient(180deg,rgba(255,255,255,0.03),rgba(255,255,255,0.01));padding:36px;border-radius:12px;max-width:760px;box-shadow:0 10px 30px rgba(2,6,23,0.6);border:1px solid rgba(255,255,255,0.04)}
+    h1{margin:0 0 8px;font-size:28px;letter-spacing:-0.02em}
+    p.lead{margin:0 0 18px;color:var(--muted);line-height:1.5}
+    .features{display:flex;gap:16px;margin-top:18px}
+    .f{flex:1;background:rgba(255,255,255,0.02);padding:14px;border-radius:8px;border:1px solid rgba(255,255,255,0.02)}
+    .btn{display:inline-block;margin-top:20px;padding:10px 16px;border-radius:8px;background:var(--accent);color:#04243b;text-decoration:none;font-weight:600}
+    footer{margin-top:18px;color:var(--muted);font-size:13px}
+  </style>
+</head>
+<body>
+  <main class="card" role="main" aria-labelledby="title">
+    <header>
+      <h1 id="title">Private Video Monitor</h1>
+      <p class="lead">A personal proof-of-concept tool that monitors selected channels and profiles for new video content, summarizes it and notifies the owner. This landing page is informational only — the software runs locally and is not a public service.</p>
+    </header>
+
+    <section class="features" aria-label="features">
+      <div class="f">
+        <strong>Local-first</strong>
+        <p class="muted">Runs on your machine; data is stored locally in a private database.</p>
+      </div>
+      <div class="f">
+        <strong>Simple & private</strong>
+        <p class="muted">Designed for a single user. No public accounts or multi-user features.</p>
+      </div>
+      <div class="f">
+        <strong>Notifications</strong>
+        <p class="muted">Sends private notifications to the owner via a configured channel.</p>
+      </div>
+    </section>
+
+    <a class="btn" href="/privacy.html">Privacy & Terms</a>
+
+    <footer>
+      <small>For personal use only. Not a public service.</small>
+    </footer>
+  </main>
+</body>
+</html>

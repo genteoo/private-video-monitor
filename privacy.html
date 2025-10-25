@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Privacy Policy — Private Video Monitor</title>
+  <style>
+    body{font-family:Inter,Segoe UI,Roboto,Arial;background:#f7fafc;color:#0b1220;padding:32px}
+    main{max-width:900px;margin:0 auto;background:#fff;padding:28px;border-radius:10px;box-shadow:0 8px 24px rgba(11,18,32,0.06)}
+    h1{margin-top:0}
+    p{color:#334155;line-height:1.6}
+    code{background:#f1f5f9;padding:2px 6px;border-radius:4px}
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy</h1>
+    <p>Last updated: 2025-10-25</p>
+
+    <p><strong>Overview</strong></p>
+    <p>This Privacy Policy describes how <em>Private Video Monitor</em> (the "Application") handles data in the context of a private, personal proof-of-concept tool. The Application is designed to run locally on a single user's machine and is not a public service. It is not intended for use by multiple users or for commercial distribution.</p>
+
+    <h2>What data is collected</h2>
+    <p>The Application only fetches and processes publicly available metadata about videos as configured by the owner. Typical data items include:</p>
+    <ul>
+      <li>Video title</li>
+      <li>Video description</li>
+      <li>Publication date</li>
+      <li>Comments (only if available and only when the configured API scopes allow retrieval)</li>
+    </ul>
+
+    <h2>Where data is stored</h2>
+    <p>All data collected by the Application is stored locally on the user's machine in a SQLite database at the path specified in the application configuration. No data is stored on a remote server by default.</p>
+
+    <h2>Third-party services</h2>
+    <p>The Application may optionally use third-party services for processing or notifications, including:</p>
+    <ul>
+      <li><strong>AI providers</strong> (for text summarization or sentiment analysis) — if configured by the owner, selected text (e.g., video description or transcript) may be sent to a third-party AI provider's API for processing.</li>
+      <li><strong>Notification services</strong> (e.g., Telegram) — if configured, the Application will send notification messages to the owner's chat ID via the chosen service's API.</li>
+    </ul>
+    <p>The owner controls whether these external services are used and accepts the associated privacy implications. When third-party services are used, data transmitted to them is subject to those providers' privacy policies.</p>
+
+    <h2>No user accounts or public sign-in</h2>
+    <p>The Application does not implement public sign-in or user accounts. It is intended for single-user operation only.</p>
+
+    <h2>Data sharing and disclosure</h2>
+    <p>Data is not shared with third parties except when the owner deliberately configures an integration (e.g., AI summarization service or notification channel). The Application does not publish data to any public endpoint.</p>
+
+    <h2>Retention and deletion</h2>
+    <p>The owner may delete the local database file to remove collected data. The Application does not implement automatic retention policies by default.</p>
+
+    <h2>Contact</h2>
+    <p>For questions about this Privacy Policy, contact: <code>your-email@example.com</code>.</p>
+  </main>
+</body>
+</html>
